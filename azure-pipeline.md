@@ -17,12 +17,11 @@ The documentation is powered by [MkDocs](https://www.mkdocs.org/). It is built a
 Do only once
 ~~~
 pip install mkdocs
-pip install mkdocs-material
 ~~~
 
 Do each time you wish to build the doc
 ~~~
-cd <to_shimming-toolbox.org_repo>
+cd <to_shimming-toolbox_repo>
 mkdocs serve
 go to http://127.0.0.1:8000 on your browser
 ~~~
