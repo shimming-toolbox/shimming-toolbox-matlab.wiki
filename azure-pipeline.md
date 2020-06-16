@@ -4,6 +4,8 @@ Given that Matlab has paid license, we need to use a local server (located at Po
 - continuous integration (CI) for tests
 - documentation build
 
+# Getting started
+
 ## CI tests
 
 ## Docs build
@@ -11,6 +13,9 @@ Given that Matlab has paid license, we need to use a local server (located at Po
 The documentation is powered by [MkDocs](https://www.mkdocs.org/). It is built automatically on our local server. 
 
 ### Build via Azure pipeline
+
+The website to control Azure builds is [here](https://dev.azure.com/neuropoly/shimming-toolbox/).
+
 
 ### Build locally
 
@@ -25,3 +30,7 @@ cd <to_shimming-toolbox_repo>
 mkdocs serve
 go to http://127.0.0.1:8000 on your browser
 ~~~
+
+# Documentation
+
+- https://qmrlab.org/2020/06/16/matlab-ci.html
