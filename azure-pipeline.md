@@ -14,7 +14,7 @@ The documentation is powered by [MkDocs](https://www.mkdocs.org/). It is built a
 
 ### Build via Azure pipeline
 
-The website to control Azure builds is [here](https://dev.azure.com/neuropoly/shimming-toolbox/).
+The website to control Azure pipelines for `shimming-toolbox` is [here](https://dev.azure.com/neuropoly/shimming-toolbox/_build).
 
 
 ### Build locally
