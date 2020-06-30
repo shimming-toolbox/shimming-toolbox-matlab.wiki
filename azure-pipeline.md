@@ -10,7 +10,7 @@ Given that Matlab has paid license, we need to use a local server (located at Po
 
 ## Docs build
 
-The documentation is powered by [MkDocs](https://www.mkdocs.org/). It is built automatically on our local server. 
+The documentation is powered by [MkDocs](https://www.mkdocs.org/). It is built automatically on our local server for every push on the `master` branch. So, if you would like to update the docs and see how it looks before merging, you need to build the doc locally. See info below.
 
 ### Build via Azure pipeline
 
