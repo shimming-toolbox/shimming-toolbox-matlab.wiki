@@ -19,12 +19,42 @@ The website to control Azure pipelines for `shimming-toolbox` is [here](https://
 
 ### Build locally
 
-Do only once
+#### Do only once
 ~~~
 pip install mkdocs
 ~~~
 
-Do each time you wish to build the doc
+#### Do each time you wish to build the doc
+
+Generate API documentation
+~~~
+matlab &
+~~~
+In matlab 
+
+~~~
+st_repo = '<to_shimming-toolbox_repo>' ;
+helpDocMd_repo = '<to_helpDocMd_repo>' ;
+cd( st_repo ) ;
+startup
+cd( helpDocMd_repo ) ;
+addpath( genpath( 'src' ) ) ;
+src = Documentor.findfiles( st_repo ) ;
+
+% Remove non-documentable files and non necessary files.
+src = src( ~contains( src , fullfile( st_repo , '/tests' ) ) ) ;
+src = src( src ~= fullfile( st_repo , 'Coils/Shim_Siemens/Shim_Prisma/ShimOpt_Prisma.m' ) ) ;
+src = src( src ~= fullfile( st_repo , 'Coils/Shim_Siemens/Shim_Prisma/Shim_HGM_Prisma/ShimOpt_HGM_Prisma.m' ) ) ;
+src = src( src ~= fullfile( st_repo , 'Coils/Shim_Siemens/Shim_Prisma/Shim_IUGM_Prisma_fit/ShimOpt_IUGM_Prisma_fit.m' ) ) ;
+src = src( src ~= fullfile( st_repo , 'Ui/ShimUse.m' ) ) ;
+
+Options.outputDir = fullfile( st_repo , '/docs/3_contributing/api-documentation' ) ;
+mkdir( Options.outputDir ) ;
+Dr = Documentor( src , Options ) ;
+Dr.printdoc() ;
+~~~
+
+Build website (on the terminal)
 ~~~
 cd <to_shimming-toolbox_repo>
 mkdocs serve
